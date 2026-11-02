@@ -1,7 +1,7 @@
 # Welcome to FareedShop.pk
 
 <p align="center">
-  <img src="https://www.fareedshop.pk/" alt="FareedShop.pk">
+  <img src="https://www.fareedshop.pk/storage/public/images/GFhWAii1dNcnxzBTQWdhg7rTJclwDWMSTu0V9OOs.png" alt="FareedShop.pk">
 </p>
 
 ## Online Shopping in Pakistan
